@@ -1,1 +1,1 @@
-https://github.com/anton-binary/wp-api-example/wiki
+[ToC](https://github.com/anton-binary/wp-api-example/wiki)
