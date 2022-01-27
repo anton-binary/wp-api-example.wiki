@@ -1,3 +1,3 @@
 Feature 1
-> User story 1
-> User story 2
+* User story 1
+* User story 2
